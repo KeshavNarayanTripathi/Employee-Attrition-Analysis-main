@@ -1,105 +1,74 @@
-# HR Attrition Analytics Dashboard (Power BI)
----
+# Employee Attrition Analytics
 
-## 🖼 Dashboard Preview
+An end-to-end **HR analytics and employee attrition analysis project** combining Python-based exploratory analysis with an interactive Power BI dashboard.
 
-![](Dashboard_Preview.png)
+## Overview
 
----
+This project analyzes employee turnover patterns to identify potential attrition drivers and translate findings into actionable HR insights.
 
-## 📊 Project Overview
+### Key Questions
 
-This project presents an **interactive HR Attrition Analytics Dashboard** built using **Power BI** to analyze employee turnover, identify key attrition drivers, and support data-driven HR decision-making.
+- Which departments have higher attrition?
+- How do overtime and job satisfaction relate to employee turnover?
+- How do salary and tenure influence retention?
+- Which employee segments may require additional retention attention?
 
-The dashboard helps answer:
+## Key KPIs
 
-* Why employees leave the organization
-* Which departments show higher attrition
-* Impact of overtime and job satisfaction
-* Salary and tenure-based retention patterns
+- Total Employees
+- Attrition Rate (%)
+- Average Salary
+- Average Tenure (Years)
 
----
+## Key Insights
 
-## 🧠 Business Objective
+- Attrition varies across departments and employee segments.
+- Employees working overtime show higher attrition in the analyzed dataset.
+- Lower job satisfaction is associated with increased employee exits.
+- A significant share of attrition occurs during the early years of tenure.
 
-To enable HR teams to:
+## Tech Stack
 
-* Monitor **attrition rate**
-* Identify **high-risk employee segments**
-* Improve **retention strategy using data insights**
+- **Python:** Pandas, NumPy, Matplotlib, Seaborn
+- **Power BI:** Interactive dashboard, DAX measures and data storytelling
+- **Excel / CSV:** Source and cleaned datasets
+- **Jupyter Notebook:** Analysis and EDA
 
----
+## Project Structure
 
-## 📌 Key KPIs
-
-* **Total Employees**
-* **Attrition Rate (%)**
-* **Average Salary**
-* **Average Tenure (Years)**
-
----
-
-## 📈 Key Insights
-
-* Higher attrition observed in specific departments.
-* Employees working **overtime** show significantly higher attrition.
-* **Low job satisfaction** strongly correlates with employee exit.
-* Majority of attrition occurs within the **first few years of tenure**.
-
----
-
-
-
-## 🛠 Tools & Technologies Used
-
-* **Power BI** – Data visualization & dashboard creation
-* **DAX** – KPI calculations and measures
-* **Python (Pandas, Matplotlib, Seaborn)** – Data cleaning & EDA
-* **Excel / CSV Dataset** – HR employee dataset
-
----
-
-## 📂 Repository Structure
-
-```
+```text
 Employee-Attrition-Analysis/
-│── Analysis.ipynb
-│── Exploratory Data Analysis.ipynb
-│── HR_Attrition_Dashboard.pbix
-│── cleaned_attrition.csv
-│── Dashboard_Preiview.png
-│── README.md
+├── Analysis.ipynb
+├── Exploratory Data Analysis.ipynb
+├── HR_Attrition_Dashboard.pbix
+├── cleaned_attrition.csv
+├── Dashboard_Preview.png
+└── README.md
 ```
 
----
+## How to Use
 
-## 🚀 How to Use
+1. Clone or download the repository.
+2. Open the notebooks in Jupyter Notebook or JupyterLab for the Python analysis.
+3. Open `HR_Attrition_Dashboard.pbix` in Power BI Desktop to explore the interactive dashboard.
 
-1. Download the **.pbix** file.
-2. Open it in **Power BI Desktop**.
-3. Interact with visuals and filters to explore attrition insights.
+## Skills Demonstrated
 
----
+- Data cleaning and preprocessing
+- Exploratory Data Analysis (EDA)
+- KPI development with DAX
+- Data visualization
+- Business-oriented insight generation
+- HR analytics and data storytelling
 
-## 🎯 Learning Outcomes
+## Author
 
-* Real-world **data cleaning & preprocessing**
-* KPI creation using **DAX**
-* HR analytics **data storytelling**
-* Professional **dashboard design & theming**
+**Keshav Narayan Tripathi**  
+Data Science Engineer | Python • SQL • Machine Learning • Data Analytics
 
----
-
-## 👨‍💻 Author
-
-**Keshav Narayan Tripathi**
-Final Year B.E. CSE | Aspiring Data Analyst
-
-* GitHub: https://github.com/KeshavNarayanTripathi
-* LinkedIn: https://www.linkedin.com/in/keshav-narayan-tripathi/
+- GitHub: https://github.com/KeshavNarayanTripathi
+- LinkedIn: https://www.linkedin.com/in/keshav-narayan-tripathi/
 
 ---
 
-## ⭐ Support
-
-If you found this project useful, consider giving it a **star ⭐ on GitHub**.
+⭐ If you find this project useful, consider starring the repository.
